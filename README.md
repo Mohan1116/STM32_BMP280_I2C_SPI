@@ -1,4 +1,4 @@
-# STM32_BMP280_I2C_SPI
+# STM32_BMP280_I2C
 ## Pin Configuration 
        b6-scl,b7-sda --BMP280
        a9-rx,a10-tx  --UART
